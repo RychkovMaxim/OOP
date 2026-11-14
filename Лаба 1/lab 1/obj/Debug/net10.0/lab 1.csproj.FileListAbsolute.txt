@@ -13,3 +13,4 @@ C:\Учёба\2 курс\ООП\Лаба 1\lab 1\obj\Debug\net10.0\lab 1.pdb
 C:\Учёба\2 курс\ООП\Лаба 1\lab 1\obj\Debug\net10.0\lab 1.genruntimeconfig.cache
 C:\Учёба\2 курс\ООП\Лаба 1\lab 1\obj\Debug\net10.0\ref\lab 1.dll
 C:\Учёба\2 курс\ООП\Лаба 1\lab 1\obj\Debug\net10.0\lab 1.csproj.Up2Date
+C:\Учёба\2 курс\ООП\Лаба 1\lab 1\obj\Debug\net10.0\lab 1.sourcelink.json

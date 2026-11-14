@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Point">
+    <Position X="6.5" Y="0.5" Width="1.5" />
+    <Members>
+      <Method Name="explicit operator double" Hidden="true" />
+      <Method Name="implicit operator int" Hidden="true" />
+      <Method Name="operator -" Hidden="true" />
+      <Method Name="operator --" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAASEBAEAAAQAAgAAAAIAAABgAAAAYAA=</HashCode>
+      <FileName>Point.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
